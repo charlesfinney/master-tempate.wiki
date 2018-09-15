@@ -1,6 +1,6 @@
-## Basic structure
+## folder structure
 
-A basic HTML5 Boilerplate site initially looks something like this:
+the master-template folders initially looks like this:
 
 ```
 .
